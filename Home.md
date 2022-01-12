@@ -13,11 +13,11 @@ The following endpoints are implemented:
 * **POST        /cpr/caserequest/c18/create/v1**              
   EIS endpoint for creating a new submission
 
-* **POST        /cpr/caserequest/c18/update/v1**
+* **POST        /cpr/caserequest/c18/update/v1**              
   EIS endpoint for updating an existing submission
 
-* **POST        /api/v2/init**
+* **POST        /api/v2/init**              
   Address Lookup Frontend endpoint to initiate the journey
 
-* **GET         /api/confirmed**
+* **GET         /api/confirmed**              
   Address Lookup Frontend endpoint to retrieve and address
