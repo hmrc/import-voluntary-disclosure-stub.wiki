@@ -7,7 +7,8 @@ This stub is for local development and staging support. It provides endpoints to
 ### Service manager
 sm --start IMPORT_VOLUNTARY_DISCLOSURE_STUB -r
 ### Locally
-sbt run or sbt 'run 7952'
+sbt run or 
+sbt 'run 7952'
 
 ## Endpoints
 The following endpoints are implemented:
